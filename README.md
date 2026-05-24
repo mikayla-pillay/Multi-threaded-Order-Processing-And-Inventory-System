@@ -14,5 +14,7 @@ Product (abstract base class)
     -DiscountedChocolate  (overrides: applies % discount to price)
     
 Technologies: C++, OOP (inheritance, polymorphism, abstract classes), multithreading, Code::Blocks
+
 My contributions: DiscountedChocolate Class, Orders Class, Overall Debugging.
+
 What I learned: Abstract classes and polymorphism in C++, multi-threaded programming, inventory system design, and compiling C++ applications for Windows.
